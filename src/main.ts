@@ -37,7 +37,7 @@ menyEl.addEventListener("click", (handelse) => {
   if (!knapp) {
     return;
   }
-  korg = laggTill(korg, knapp.dataset.id ?? "");
+  korg = laggTill(korg, Number(knapp.dataset.id));
   ritaKorg();
   visaStatus(statusEl, "Lagt i korgen");
 });
