@@ -16,3 +16,7 @@ import { laggTill, taBort, totalPris, antalSt } from "./korg";
 test("taBort: Daniel Test - Tom korg ändrar ingenting", () => {
   assertEqual(taBort([], 1), []);
 });
+
+
+test("antalSt: Daniel Test - summerar antal", 
+    () => assertEqual(antalSt([{ id: 2, antal: 13 }, { id: 5, antal: 8 }]), 21));
