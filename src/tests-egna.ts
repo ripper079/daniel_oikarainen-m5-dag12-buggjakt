@@ -1,6 +1,7 @@
 import { test, testAsync, assertEqual, assertTrue } from "./testlib";
 import { laggTill, taBort, totalPris, antalSt } from "./korg";
 import { meny } from './tests'
+import { formateraPris } from "./pris";
 
 // DINA tester. Skriv ett test för varje bugg du hittar, INNAN du rättar den. Testet ska vara rött först och grönt efter rättningen.
 // Mall:
@@ -26,3 +27,8 @@ test("antalSt: Daniel Test - summerar antal",
 
 test("totalPris: Daniel Test - Flera rader och antal st", () => 
     assertEqual(totalPris([{id: 1, antal:5}, {id: 3, antal:4}], meny), 411));
+
+
+
+test("formateraPris: Daniel Test - Avrundat till 2 decimaler", () =>
+    assertEqual(formateraPris(72.557), "72,56 kr"));
