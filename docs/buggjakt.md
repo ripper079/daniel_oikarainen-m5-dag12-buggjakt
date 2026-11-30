@@ -16,18 +16,23 @@ Tid start: \_**\_ Tid slut: \_\_**
 | 6   | Går ej resetta sidan med reload - Måste starta om server | x                  | När korgen inte funka - villa jag nolla all   | Går ta bort manuellt via Stoarage->Local Storage |
 | 7   | Dubbel meddelande till köket vid inskriving av text      | x                  | Under korgen                                  |                                                  |
 
-Antal buggar jag hittade i omgång 1:
+Antal buggar jag hittade i omgång 7:
 
 ## Omgång 2: läs koden (20 minuter)
 
 Tid start: \_**\_ Tid slut: \_\_**
 
-| #   | Symptom eller misstanke | Fil och rad                                                          | Bekräftat med test eller DevTools? | Rättad? |
-| --- | ----------------------- | -------------------------------------------------------------------- | ---------------------------------- | ------- |
-| 1   | Saknas limmet main fil  | main.js inte inkluderad i index.html. Ska ligga i en script funktion | snabb inspektion                   |         |
-| 2   | Ser lite tom ut         | index.html                                                           | snabb inspektion                   |         |
+| #   | Symptom eller misstanke                                  | Fil och rad                                                          | Bekräftat med test eller DevTools?               | Rättad? |
+| --- | -------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------ | ------- |
+| 1   | Saknas limmet main fil                                   | main.js inte inkluderad i index.html. Ska ligga i en script funktion | snabb inspektion                                 |         |
+| 2   | Ser lite tom ut                                          | index.html                                                           | snabb inspektion                                 |         |
+| 3   | Hur den beräknar helgena kommer bugga                    | tider.js - 5                                                         | Snabbanalys i källkod                            |         |
+| 4   | Filterar veg rätter fel                                  | filter.js - 4 till 6                                                 | Snabbanalys i källkod                            |         |
+| 5   | npx tsc --noEmit --watch                                 | 3 fel i terminalen. korg.ts är ett av felen                          | VSCode bekräftade dessa                          |         |
+| 6   | Saknar funktion för att tomma localstorage               | lagring.ts - Enbart spara och ladd data från localstorage            | Snabbanalys i källkod                            |         |
+| 7   | Formatering av pris - fel skall inte visa ,00 vid heltal | Rad 3 - function formateraPris                                       | Webb output stämmer inte med kommentar i pris.ts |         |
 
-Antal nya buggar jag hittade i omgång 2:
+Antal nya buggar jag hittade i omgång 7:
 
 ## Så hittade jag dem (strategi)
 
