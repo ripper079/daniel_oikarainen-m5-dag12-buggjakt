@@ -50,7 +50,7 @@ korgEl.addEventListener("click", (handelse) => {
   if (!knapp) {
     return;
   }
-  korg = taBort(korg, knapp.dataset.id ?? "");
+  korg = taBort(korg, Number(knapp.dataset.id));
   ritaKorg();
   visaStatus(statusEl, "Borttagen");
 });

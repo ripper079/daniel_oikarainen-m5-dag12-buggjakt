@@ -1,3 +1,5 @@
+import { test, testAsync, assertEqual, assertTrue } from "./testlib";
+import { laggTill, taBort, totalPris, antalSt } from "./korg";
 // DINA tester. Skriv ett test för varje bugg du hittar, INNAN du rättar den. Testet ska vara rött först och grönt efter rättningen.
 // Mall:
 //
@@ -9,3 +11,8 @@
 //
 // För tester som rör DOM: skapa element med document.createElement i testet.
 // För localStorage: localStorage.setItem("kafe-korg", "{trasig") och kontrollera att laddaKorg() inte kraschar.
+
+
+test("taBort: Daniel Test - Tom korg ändrar ingenting", () => {
+  assertEqual(taBort([], 1), []);
+});

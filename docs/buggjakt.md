@@ -31,6 +31,7 @@ Tid start: \_**\_ Tid slut: \_\_**
 | 5   | npx tsc --noEmit --watch                                 | 3 fel i terminalen. korg.ts är ett av felen                          | VSCode bekräftade dessa                          |         |
 | 6   | Saknar funktion för att tomma localstorage               | lagring.ts - Enbart spara och ladd data från localstorage            | Snabbanalys i källkod                            |         |
 | 7   | Formatering av pris - fel skall inte visa ,00 vid heltal | Rad 3 - function formateraPris                                       | Webb output stämmer inte med kommentar i pris.ts |         |
+| 8   | Totalpris fungerar inte - tar inte hänsyn till antal     | Rad 3 - function formateraPris                                       | Webb output                                      |         |
 
 Antal nya buggar jag hittade i omgång 7:
 
