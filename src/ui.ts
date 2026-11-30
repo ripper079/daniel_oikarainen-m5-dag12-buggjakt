@@ -36,7 +36,7 @@ export function visaKorg(container: HTMLElement, korg: KorgRad[], meny: Ratt[], 
   if (kommentar) {
     html += `<p class="kommentar">Till köket: ${kommentar}</p>`;
   }
-  container.innerHTML = html;
+  container.textContent = html;
 }
 
 export function visaStatus(element: HTMLElement, text: string): void {
