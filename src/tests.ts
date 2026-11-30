@@ -7,7 +7,7 @@ import { arOppetNu } from "./tider";
 import type { Ratt } from "./typer";
 import { filtrera } from "./filter";
 
-const meny: Ratt[] = [
+export const meny: Ratt[] = [
   { id: 1, namn: "Bulle", pris: 35, kategori: "bakverk", vegetarisk: true, bild: "" },
   { id: 2, namn: "Kaffe", pris: 32.5, kategori: "dryck", vegetarisk: true, bild: "" },
   { id: 3, namn: "Macka", pris: 59, kategori: "lunch", vegetarisk: false, bild: "" },

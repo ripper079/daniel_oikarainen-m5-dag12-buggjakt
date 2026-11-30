@@ -1,5 +1,7 @@
 import { test, testAsync, assertEqual, assertTrue } from "./testlib";
 import { laggTill, taBort, totalPris, antalSt } from "./korg";
+import { meny } from './tests'
+
 // DINA tester. Skriv ett test för varje bugg du hittar, INNAN du rättar den. Testet ska vara rött först och grönt efter rättningen.
 // Mall:
 //
@@ -20,3 +22,7 @@ test("taBort: Daniel Test - Tom korg ändrar ingenting", () => {
 
 test("antalSt: Daniel Test - summerar antal", 
     () => assertEqual(antalSt([{ id: 2, antal: 13 }, { id: 5, antal: 8 }]), 21));
+
+
+test("totalPris: Daniel Test - Flera rader och antal st", () => 
+    assertEqual(totalPris([{id: 1, antal:5}, {id: 3, antal:4}], meny), 411));
