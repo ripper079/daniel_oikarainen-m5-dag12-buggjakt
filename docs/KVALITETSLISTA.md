@@ -23,7 +23,7 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 
 ## 3. Säkerhet
 
-- [ ] Ingen `innerHTML` med data som kommer från användare eller nätet.
+- [x] Ingen `innerHTML` med data som kommer från användare eller nätet.
 - [ ] Inga hemliga nycklar eller lösenord i koden eller historiken (`git log -p` sök på "key", "token").
 - [ ] `.gitignore` finns och innehåller `.env`, `node_modules/` och `*.log`.
 - [ ] Data från `localStorage` och `fetch` valideras innan den används.
