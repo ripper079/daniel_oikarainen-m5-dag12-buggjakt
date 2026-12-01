@@ -14,7 +14,7 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 ## 2. Tillgänglighet
 
 - [ ] Hela appen går att använda med bara tangentbordet (Tab, Enter, Space). Fokus syns hela tiden.
-- [ ] Alla bilder har `alt` (eller `alt=""` om de bara är dekoration).
+- [x] Alla bilder har `alt` (eller `alt=""` om de bara är dekoration).
 - [ ] Alla formulärfält har en synlig `label` kopplad med `for` och `id`.
 - [ ] Ändringar som användaren inte ser direkt (status, fel, laddar) ligger i en region med `aria-live` eller `role="status"` / `role="alert"`.
 - [ ] Knappar har en begriplig text eller `aria-label`.
@@ -43,10 +43,10 @@ Kör Lighthouse (F12, fliken Lighthouse, läge _Navigation_, _Mobile_) och fyll 
 
 | Kategori       | Poäng före | Poäng efter | Mål |
 | -------------- | ---------- | ----------- | --- |
-| Performance    |            |             | 90+ |
-| Accessibility  |            |             | 95+ |
-| Best Practices |            |             | 95+ |
-| SEO            |            |             | 90+ |
+| Performance    | 86         |             | 90+ |
+| Accessibility  | 91         |             | 95+ |
+| Best Practices | 100        |             | 95+ |
+| SEO            | 83         |             | 90+ |
 
 Vad var det viktigaste Lighthouse hittade, och vad gjorde du åt det?
 
