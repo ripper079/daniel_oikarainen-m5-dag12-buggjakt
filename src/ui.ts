@@ -36,8 +36,8 @@ export function visaKorg(container: HTMLElement, korg: KorgRad[], meny: Ratt[], 
       raderaKnapp.type = "button";
       raderaKnapp.className = "ta-bort";
       raderaKnapp.dataset.id = `${rad.id}`;
-      raderaKnapp.setAttribute("aria-label", `Ta bort ${ratt.namn}`);
       raderaKnapp.textContent = "Ta bort";
+      raderaKnapp.setAttribute("aria-label", `Ta bort ${ratt.namn}`);
       //Skapa list item
       const listItem = document.createElement("li");
       listItem.textContent = `${rad.antal} × ${ratt.namn} = ${formateraPris(rad.antal * ratt.pris)} `;
@@ -48,7 +48,7 @@ export function visaKorg(container: HTMLElement, korg: KorgRad[], meny: Ratt[], 
   const p = document.createElement("p");
   p.className = "summa";
   p.textContent = `Summa: ${formateraPris(totalPris(korg, meny))}`;
-  orderlist.append(p);
+  container.append(p);
   if (kommentar) {
     const pComment = document.createElement("p");
     pComment.className = "kommentar";

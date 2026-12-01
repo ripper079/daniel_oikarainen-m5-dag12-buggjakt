@@ -15,9 +15,9 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 
 - [x] Hela appen går att använda med bara tangentbordet (Tab, Enter, Space). Fokus syns hela tiden.
 - [x] Alla bilder har `alt` (eller `alt=""` om de bara är dekoration).
-- [ ] Alla formulärfält har en synlig `label` kopplad med `for` och `id`.
+- [x] Alla formulärfält har en synlig `label` kopplad med `for` och `id`.
 - [ ] Ändringar som användaren inte ser direkt (status, fel, laddar) ligger i en region med `aria-live` eller `role="status"` / `role="alert"`.
-- [ ] Knappar har en begriplig text eller `aria-label`.
+- [x] Knappar har en begriplig text eller `aria-label`.
 - [ ] Färgkontrasten är minst 4.5:1 för vanlig text (kontrollera i DevTools eller Lighthouse).
 - [ ] Sidan fungerar vid 200 % zoom utan att innehåll försvinner eller kräver sidscroll.
 
