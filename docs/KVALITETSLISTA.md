@@ -25,12 +25,12 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 
 - [x] Ingen `innerHTML` med data som kommer från användare eller nätet.
 - [ ] Inga hemliga nycklar eller lösenord i koden eller historiken (`git log -p` sök på "key", "token").
-- [ ] `.gitignore` finns och innehåller `.env`, `node_modules/` och `*.log`.
+- [x] `.gitignore` finns och innehåller `.env`, `node_modules/` och `*.log`.
 - [ ] Data från `localStorage` och `fetch` valideras innan den används.
 
 ## 4. Kodkvalitet
 
-- [ ] Inga `var`, inga `==` (förutom medvetet `== null`).
+- [x] Inga `var`, inga `==` (förutom medvetet `== null`).
 - [ ] Inga magiska tal eller texter som upprepas på flera ställen.
 - [ ] Ingen funktion är längre än omkring 25 rader eller gör mer än en sak.
 - [ ] Inga bortkommenterade kodblock, inga `console.log` kvar för felsökning.
