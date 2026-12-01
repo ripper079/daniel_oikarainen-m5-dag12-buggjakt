@@ -37,15 +37,22 @@ Antal nya buggar jag hittade i omgång 7:
 ## Så hittade jag dem (strategi)
 
 Vilka metoder fungerade bäst? (Rödgröna tester? Console? Network? Läsa koden?)
+Bärjade med 20 min manuellt test av sidan, och sedan 20 min kod analys. Försökte hitta "low fruit hanging" first och återgärdade dessa.
+Tester (befintliga samt egna skriva), console log output, network fliken och även ett lighthouse test.
+Använde även mkt av VS Code find funktion för att hitta t.ex ==
 
 ## Ett test per bugg
 
 Pekar på vilket test i src/tests-egna.ts som visar varje bugg (rött före, grönt efter):
 
-| #   | Test |
-| --- | ---- |
-| 1   |      |
+| #   | Test                                                   |
+| --- | ------------------------------------------------------ |
+| 1   | taBort: Daniel Test - Tom korg ändrar ingenting        |
+| 2   | antalSt: Daniel Test - summerar antal                  |
+| 3   | totalPris: Daniel Test - Flera rader och antal st      |
+| 4   | formateraPris: Daniel Test - Avrundat till 2 decimaler |
 
 ## Reflektion
 
 Vilken bugg var svårast att hitta, och varför? Vilken hade du aldrig hittat utan verktyg?
+Tillgängligheten, tar längst tid att hitta och åtgärda. Men dom svåraste buggarna...det är dom jag har troligtvis har missat...
