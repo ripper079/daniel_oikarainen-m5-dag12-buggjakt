@@ -13,7 +13,7 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 
 ## 2. Tillgänglighet
 
-- [ ] Hela appen går att använda med bara tangentbordet (Tab, Enter, Space). Fokus syns hela tiden.
+- [x] Hela appen går att använda med bara tangentbordet (Tab, Enter, Space). Fokus syns hela tiden.
 - [x] Alla bilder har `alt` (eller `alt=""` om de bara är dekoration).
 - [ ] Alla formulärfält har en synlig `label` kopplad med `for` och `id`.
 - [ ] Ändringar som användaren inte ser direkt (status, fel, laddar) ligger i en region med `aria-live` eller `role="status"` / `role="alert"`.
