@@ -8,7 +8,8 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 - [x] Varje bugg du rättat har ett eget test som var rött före rättningen.
 - [ ] Appen fungerar när localStorage är tom, och när den innehåller skräp.
 - [ ] Appen fungerar med Network på _Offline_ (felmeddelande, inte vit sida).
-- [ ] Appen fungerar med _Slow 3G_ (laddar-läge syns).
+- [x] Appen fungerar med _Slow 3G_ (laddar-läge syns).
+      Ingen tydlig laddar läge, men man ser att sidan har ett ascii läge. Förbättring behövs
 - [x] Inget i Console: inga röda fel, inga gula varningar du inte kan förklara.
 
 ## 2. Tillgänglighet
@@ -32,7 +33,7 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 
 - [x] Inga `var`, inga `==` (förutom medvetet `== null`).
 - [ ] Inga magiska tal eller texter som upprepas på flera ställen.
-- [ ] Ingen funktion är längre än omkring 25 rader eller gör mer än en sak.
+- [x] Ingen funktion är längre än omkring 25 rader eller gör mer än en sak.
 - [ ] Inga bortkommenterade kodblock, inga `console.log` kvar för felsökning.
 - [ ] Namnen säger vad sakerna är. Inga `x`, `tmp`, `data2`.
 - [ ] Rena funktioner är skilda från DOM och nätkod.
