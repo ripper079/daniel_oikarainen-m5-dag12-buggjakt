@@ -5,7 +5,9 @@ Gå igenom listan för appen när buggarna är rättade, och igen före redovisn
 ## 1. Funktion
 
 - [x] Alla tester är gröna (`tests.html`).
+      Kvalite säkring!
 - [x] Varje bugg du rättat har ett eget test som var rött före rättningen.
+      Implementerat pga återigen kvalitesäkring.
 - [ ] Appen fungerar när localStorage är tom, och när den innehåller skräp.
 - [ ] Appen fungerar med Network på _Offline_ (felmeddelande, inte vit sida).
 - [x] Appen fungerar med _Slow 3G_ (laddar-läge syns).
