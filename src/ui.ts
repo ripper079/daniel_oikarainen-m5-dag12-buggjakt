@@ -18,6 +18,7 @@ export function visaMeny(container: HTMLElement, meny: Ratt[]): void {
     knapp.className = "lagg-till";
     knapp.dataset.id = String(ratt.id);
     knapp.textContent = "Lägg i korgen";
+    knapp.setAttribute("aria-label", `Lägg i korgen ${ratt.namn}`);
     kort.append(bild, rubrik, pris, knapp);
     container.append(kort);
   }
