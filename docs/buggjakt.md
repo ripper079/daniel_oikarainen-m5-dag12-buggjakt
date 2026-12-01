@@ -11,10 +11,10 @@ Tid start: \_**\_ Tid slut: \_\_**
 | 1   | Bakgrund saknas                                          | Hela sidan         | Hela sidan saknas färger                      |                                                  |
 | 2   | Nav länkar saknas                                        | header/nav         | Totalt uppenbart                              |                                                  |
 | 3   | Knapp till APi anropas                                   | Brevid vegetariskt | Totalt uppenbart                              |                                                  |
-| 4   | Filtrering vegetariskt - funkar ej                       | x                  | Visar kött och fisk alternativ                |                                                  |
-| 5   | Order spec - Saknas - Kassa visar fel                    | x                  | Under korgen                                  |                                                  |
+| 4   | Filtrering vegetariskt - funkar ej                       | x                  | Visar kött och fisk alternativ                | JA                                               |
+| 5   | Order spec - Saknas - Kassa visar fel                    | x                  | Under korgen                                  | JA                                               |
 | 6   | Går ej resetta sidan med reload - Måste starta om server | x                  | När korgen inte funka - villa jag nolla all   | Går ta bort manuellt via Stoarage->Local Storage |
-| 7   | Dubbel meddelande till köket vid inskriving av text      | x                  | Under korgen                                  |                                                  |
+| 7   | Dubbel meddelande till köket vid inskriving av text      | x                  | Under korgen                                  | JA                                               |
 
 Antal buggar jag hittade i omgång 7:
 
@@ -24,14 +24,13 @@ Tid start: \_**\_ Tid slut: \_\_**
 
 | #   | Symptom eller misstanke                                  | Fil och rad                                                          | Bekräftat med test eller DevTools?               | Rättad? |
 | --- | -------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------ | ------- |
-| 1   | Saknas limmet main fil                                   | main.js inte inkluderad i index.html. Ska ligga i en script funktion | snabb inspektion                                 |         |
+| 1   | Saknas limmet main fil                                   | main.js inte inkluderad i index.html. Ska ligga i en script funktion | snabb inspektion                                 | JA      |
 | 2   | Ser lite tom ut                                          | index.html                                                           | snabb inspektion                                 |         |
-| 3   | Hur den beräknar helgena kommer bugga                    | tider.js - 5                                                         | Snabbanalys i källkod                            |         |
-| 4   | Filterar veg rätter fel                                  | filter.js - 4 till 6                                                 | Snabbanalys i källkod                            |         |
-| 5   | npx tsc --noEmit --watch                                 | 3 fel i terminalen. korg.ts är ett av felen                          | VSCode bekräftade dessa                          |         |
+| 3   | Hur den beräknar helgena kommer bugga                    | tider.js - 5                                                         | Snabbanalys i källkod                            | JA      |
+| 5   | npx tsc --noEmit --watch                                 | 3 fel i terminalen. korg.ts är ett av felen                          | VSCode bekräftade dessa                          | JA      |
 | 6   | Saknar funktion för att tomma localstorage               | lagring.ts - Enbart spara och ladd data från localstorage            | Snabbanalys i källkod                            |         |
-| 7   | Formatering av pris - fel skall inte visa ,00 vid heltal | Rad 3 - function formateraPris                                       | Webb output stämmer inte med kommentar i pris.ts |         |
-| 8   | Totalpris fungerar inte - tar inte hänsyn till antal     | Rad 3 - function formateraPris                                       | Webb output                                      |         |
+| 7   | Formatering av pris - fel skall inte visa ,00 vid heltal | Rad 3 - function formateraPris                                       | Webb output stämmer inte med kommentar i pris.ts | JA      |
+| 8   | Totalpris fungerar inte - tar inte hänsyn till antal     | Rad 3 - function formateraPris                                       | Webb output                                      | JA      |
 
 Antal nya buggar jag hittade i omgång 7:
 

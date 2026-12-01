@@ -1,4 +1,8 @@
-node_modules
-dist
+node_modules/
+dist/
+build/
+logs/
+*.log
 *.local
 .DS_Store
+.env
