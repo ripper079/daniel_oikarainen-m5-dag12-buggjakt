@@ -46,12 +46,13 @@ Kör Lighthouse (F12, fliken Lighthouse, läge _Navigation_, _Mobile_) och fyll 
 
 | Kategori       | Poäng före | Poäng efter | Mål |
 | -------------- | ---------- | ----------- | --- |
-| Performance    | 86         |             | 90+ |
-| Accessibility  | 91         |             | 95+ |
-| Best Practices | 100        |             | 95+ |
-| SEO            | 83         |             | 90+ |
+| Performance    | 86         | 87          | 90+ |
+| Accessibility  | 91         | 100         | 95+ |
+| Best Practices | 100        | 100         | 95+ |
+| SEO            | 83         | 83          | 90+ |
 
 Vad var det viktigaste Lighthouse hittade, och vad gjorde du åt det?
+Tillgänglighet var mitt prio här. Siktade på 96 men fick full pott. Körde testet 3 ggr!
 
 ## 6. Dokumentation
 
